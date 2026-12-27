@@ -1,0 +1,5 @@
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}#stage{position:fixed;inset:0;display:grid;place-items:center;overscroll-behavior:none;touch-action:none}#plane{position:relative;width:100vw;height:100dvh;overflow:hidden;background:#000}
+/* Owner-approved fill crop: the 1920x1080 recording's picture is y=130..950.
+   Fit that 1920x820 picture to the viewport; scale every source pixel equally.
+   This crops the source letterboxing and side edges without re-encoding. */
+video,#held-frame{position:absolute;left:50%;top:50%;width:max(100vw,234.146342dvh);height:max(56.25vw,131.707318dvh);transform:translate(-50%,-50%);object-fit:contain}#held-frame[hidden]{display:none}
